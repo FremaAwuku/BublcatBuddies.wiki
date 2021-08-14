@@ -37,6 +37,7 @@ DELETE / /events/:eventId
 * events/eventId:/rsvps
 * would need to import events router
 
+# /rsvps
 GET /rsvps
 * Displays a specific events expected participants 
 
