@@ -1,20 +1,24 @@
 # Log-in page
 ## This page displays a log-in form
-* GET /login
+
+GET /login
 * Shows user login form
 
 # Register
-#POST /signup
-##Logs valid users in  
+## This page displays a signup form
 
-This page displays a signup form
-Sign up page
+GET /signup
+POST /signup
+* Logs valid users in  
 
 
-POST /users
-Splash page
-This page displays upcoming events and events friends are going as well as navigation to you personal profile, a place to search for other users and events
+
+# Splash page
+
 GET /
+* This page displays upcoming events and events friends are going as well as navigation to you personal profile, a place to search for other users and events
+
+
 
 # /events
 
