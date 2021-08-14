@@ -31,4 +31,22 @@
 * ROUTE (“/events/:eventId/delete”)
 * Allows users to delete events listed in database
 
+# RSVP 
+
+##Logged in users can show interest in an event .
+###"As a user, I want to show interest in a specific to let my friends know which event i’m interested attending
+
+* ROUTE (“/events/:eventId/rsvp”)
+*CHECK BOX INTEREST
+ 
+##Logged in users can update their interest to an RSVP to events  .
+###"As a user, I want to RSVP to a specific event to let my friends know which events i'm going to as well as keep track of past and upcoming events
+
+* ROUTE (“/events/:eventId/rsvp”)
+
+##Logged in users can unRSVP to event.
+###"As a user, I want to unRSVP from a specific event , and show that I am no longer attending that event
+
+	> ROUTE (“/events/:eventId/remove-rsvp”)
+
 # TO BE COMPLETED..
