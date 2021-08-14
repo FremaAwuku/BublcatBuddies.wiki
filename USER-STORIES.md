@@ -9,8 +9,9 @@
 ###"As a UNREGISTERED/UNAUTHORIZED USER, I want to SEE ALL AVAILABLE events 	
 > ROUTE (“/events”)
 	* anyone can do more research about a specific event
-##Anyone can see all events (Past and Upcoming) 
-###"As a REGISTERED/AUTHORIZED USER, I want to SEE A SPECIFIC event
+
+## Anyone can see all events (Past and Upcoming) 
+### "As a REGISTERED/AUTHORIZED USER, I want to SEE A SPECIFIC event
  > ROUTE (“/events/eventId:”)
 	* anyone can do more research about a specific event
 
