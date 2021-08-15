@@ -34,39 +34,43 @@ GET /events/add
 POST /events
 * adds valid events to database
 
-PUT /events/:eventId/edit
+PUT /events/:eventId
 * Allows users to edit events 
 
-DELETE / /events/:eventId
-* events/eventId:/rsvps
-* would need to import events router
+DELETE  /events/:eventId
+* Allows authorized user to delete their event from the events page
+
 
 # /rsvps
-GET /rsvps
+GET /rsvps/:eventId
 * Displays a specific events expected participants 
 
-GET /rsvps/add
-* Displays RSVP form that gives you the option to add interest or confirmation
+GET /rsvps/:eventId/add
+* Displays RSVP form that gives you the option to add interest or confirmation to and event
 
-POST /rsvps
+POST /rsvps/:eventId
 * Adds valid RSVP to the database
 
-PUT /rsvps/edit
+PUT /rsvps/:eventId/edit
 * Allows users to edit interest to RSVP
  
-DELETE /rsvps/delete
+DELETE /rsvps/:eventId/delete
 
-# /bublcat-buddies 
+# /bublcat-buddies
+
 ## Lists potential friends as well as friends lis 
 
-GET /bublcat-buddies
+GET /users
 * Renders a search that give user the option to ADD(POST /bublcat-budies) to their bublcat-buddies list
 
-GET /bublcat-buddies/userId
+GET /bublcat-buddies/:userId
 * Renders users individual friends list
 
-POST /bublcat-buddies/userId
+POST /bublcat-buddies/:userId
 * FOUND IN SEARCH allows users to add to specific user to bublcat buddies list 
 
-PUT /bublcat-buddies/userId
-* Edit bublact 
+PUT /bublcat-buddies/:userId
+* Edit bublact buddies list
+
+
+*** USERS CANNOT DELETE THEIR LISTS
