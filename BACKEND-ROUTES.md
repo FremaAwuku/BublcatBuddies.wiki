@@ -6,7 +6,10 @@
 Logged in users can add/edit/delete friends from their lists.The user can update or delete them with visible confirmation without causing a refresh/redirect.
 
 > GET api/events 
-* gets all events 
+* gets all events
+ 
+> GET api/events/:eventId
+* gets specific events 
 
 > POST api/events
 * create a new event 
