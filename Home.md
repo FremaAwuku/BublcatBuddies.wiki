@@ -6,10 +6,7 @@ Welcome to the Instagram-Clone wiki!
 
 [Database Schema](./database-schema)
 
-[Redux State](./redux-state)
-
 [Frontend Routes](./frontend-routes)
 
 [API Routes](./api-routes)
 
-[Wireframes](./wireframes)
